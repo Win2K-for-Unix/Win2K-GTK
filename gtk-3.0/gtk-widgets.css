@@ -361,7 +361,7 @@ GtkComboBox.combobox-entry .button:insensitive,
 }
 
 .entry.readonly {
-    background-color: #efebe7;
+    background-color: #d4d0c8;
     background-image: none;
 }
 

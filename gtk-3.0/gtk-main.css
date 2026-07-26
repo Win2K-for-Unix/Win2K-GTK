@@ -1,11 +1,11 @@
-/*default color scheme */
-@define-color bg_color #d4cfc7;
+/*default color scheme — Windows 2000 silver + classic blue */
+@define-color bg_color #d4d0c8;
 @define-color fg_color #000000;
 @define-color base_color #ffffff;
 @define-color text_color #000000;
-@define-color selected_bg_color #1c40a8;
+@define-color selected_bg_color #0a246a;
 @define-color selected_fg_color #ffffff;
-@define-color tooltip_bg_color #FFFFBF;
+@define-color tooltip_bg_color #ffffe1;
 @define-color tooltip_fg_color #000000;
 
 /* misc colors used by gtk+ */
@@ -17,15 +17,15 @@
 @define-color question_bg_color rgb (138, 173, 212);
 @define-color error_fg_color rgb (235, 235, 235);
 @define-color error_bg_color rgb (223, 56, 44);
-@define-color link_color @selected_bg_color;
+@define-color link_color #0a246a;
 @define-color success_color #4e9a06;
 @define-color error_color #df382c;
 
-/* theme common colors */
-@define-color button_bg_color #EFEBE7;
-@define-color notebook_button_bg_color #EFEBE7;
-@define-color button_insensitive_bg_color #EFEBE7;
-@define-color dark_bg_color #d4cfc7;
+/* theme common colors — silver W2K chrome */
+@define-color button_bg_color #d4d0c8;
+@define-color notebook_button_bg_color #d4d0c8;
+@define-color button_insensitive_bg_color #d4d0c8;
+@define-color dark_bg_color #d4d0c8;
 @define-color dark_fg_color #000000;
 
 @define-color backdrop_fg_color mix (@bg_color, @fg_color, 0.8);
